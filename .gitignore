@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model outputs / large artifacts (track selectively only if approved)
+*.h5
+*.keras
+*.pt
+*.pth
+models/
+checkpoints/
+
+# Dataset files: do not commit source dataset archives or bulk images by default
+data/raw/
+data/processed/
+*.zip
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
