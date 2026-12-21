@@ -1,0 +1,12 @@
+﻿ID,Task,Proposed lead,Support/reviewer,Priority,Status,Evidence / acceptance condition
+T01,"Confirm project title, scope, six classes, and research question",Both,Both,High,To do,Agreed proposal version reviewed by both members
+T02,Review related CNN waste-classification literature and refine research gap,Both,Both,High,To do,Literature comparison table with verified sources
+T03,Download and inspect TrashNet; record access date and archive details,Hans (proposed),Gianne,High,To do,Dataset inspection log and permitted sample evidence
+T04,Verify dataset image license and attribution conditions,Both,Both,High,To do,Saved license/source evidence and written decision
+T05,Prepare data dictionary and class distribution check,Hans (proposed),Gianne,High,To do,Data dictionary and verified counts
+T06,Compare and finalize technology stack and dependency licenses,Gianne (proposed),Hans,High,To do,Completed W1-C comparison and environment plan
+T07,Prepare README and repository documentation,Gianne (proposed),Hans,High,In progress,README reviewed and committed
+T08,Draft system architecture and model workflow,Both,Both,Medium,To do,Architecture diagram with upload-to-prediction flow
+T09,Prepare initial schedule and risk register,Both,Both,High,To do,Reviewed schedule and risk register
+T10,Prepare and verify Week 01 accomplishment report,Both,Both,High,To do,Report reflects actual work and individual contributions
+T11,Export proposal and supporting artifacts to PDF; verify Google Docs access,Both,Both,High,To do,PDFs open; instructor Editor access confirmed

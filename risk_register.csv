@@ -1,0 +1,9 @@
+﻿Risk ID,Risk,Likelihood,Impact,Mitigation / response,Owner,Status
+R01,Dataset image-use terms may be unclear or not permit intended use,Medium,High,Inspect original repository and dataset card; retain license evidence; ask instructor before use if ambiguous,Both,Open
+R02,"Dataset class imbalance, especially the trash class",High,Medium,Use stratified partitions where feasible; report per-class metrics and macro-F1; avoid unsupported claims,Hans (proposed),Open
+R03,Controlled backgrounds may limit generalization to real-world images,High,High,State limitation; consider a separately collected and approved external test set only if feasible,Both,Open
+R04,"Team members are beginners in Python, ML, and web development",High,Medium,"Use staged learning tasks, small milestones, code review, and shared explanations",Both,Open
+R05,Training resources or runtime availability may be limited,Medium,Medium,Start with a manageable model/input size; document compute limits; use available Colab/local resources,Hans (proposed),Open
+R06,Model may force unrelated/non-waste images into one of six classes,Medium,High,Document closed-set limitation; consider rejection handling only if approved and experimentally evaluated,Both,Open
+R07,Integration between trained model and Flask app may fail,Medium,Medium,Define model input/output contract early; test preprocessing and inference separately,Gianne (proposed),Open
+R08,"Credentials, private information, or large data files may be committed accidentally",Low,High,Use .gitignore; never commit secrets; review staged files before push,Both,Open
