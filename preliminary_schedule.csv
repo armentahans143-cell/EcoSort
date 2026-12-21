@@ -1,9 +1,0 @@
-﻿Week / period,Planned activity,Expected evidence / output,Notes
-Week 01,"Concept, dataset feasibility, technology assessment, repository and controls",W1-A to W1-E planning package,Current activity; record actual completion only
-Week 02,Apply instructor feedback; finalize requirements and initial architecture,"Revised proposal, requirements, architecture sketch",Adjust to actual course instructions
-Weeks 03–04,"Python, image processing, dataset exploration and baseline preparation","Exploration notebook, data inspection report",Do not begin final test-set tuning
-Weeks 05–06,Implement baseline CNN and training pipeline,Versioned training code and experiment log,Exact architecture/settings to be documented
-Weeks 07–08,Implement augmentation alternative and conduct controlled comparison,"Experiment records, metrics, confusion matrix",Use same partitions and fair comparison
-Weeks 09–10,Develop web upload and prediction workflow; integrate model,Working prototype and integration tests,Subject to actual class calendar and instructor milestones
-Weeks 11–12,"Functionality/usability checks, revisions, documentation","Test records, user feedback if approved",Obtain permissions/approvals before participant data collection
-Remaining semester,"Validation, refinement, final report and presentation preparation",Validated prototype and final documentation,Revise based on official semester schedule
